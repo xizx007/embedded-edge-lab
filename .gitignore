@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.exe
+/build/
+*.sqlite*
+*.db
+cloud_config.json
+.env*
+*.log
+.vscode/
+.idea/
