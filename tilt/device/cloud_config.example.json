@@ -1,0 +1,7 @@
+{
+  "product_key": "",
+  "product_secret": "",
+  "server": "",
+  "report_seconds": 5,
+  "ids": {"led": 1, "tilt": 2, "alarm": 3, "temperature": 4, "angle_valid": 5}
+}
